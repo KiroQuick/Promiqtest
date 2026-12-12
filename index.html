@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PROMIQ — Cinema Noir Editorial</title>
+<meta name="description" content="A cinema-grade editorial showcase built with GSAP, ScrollTrigger and Lenis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor" aria-hidden="true"><span class="cursor__label"></span></div>
+<div class="preview" aria-hidden="true"><img alt="" src=""></div>
+
+<header class="hud">
+  <a class="hud__logo" href="#top">PROMIQ<span>®</span></a>
+  <div class="mono hud__tc"><span class="dot"></span> REC <span id="timecode">00:00:00:00</span></div>
+  <div class="mono hud__ch">CH <span id="chapterNow">01</span> / 04</div>
+  <div class="hud__bar"><i id="progressBar"></i></div>
+</header>
+
+<main id="top">
+  <!-- ACT I -->
+  <section class="hero" data-chapter="01">
+    <div class="hero__bg"><img src="https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=crop&w=2400&q=80" alt="Spiral concrete architecture"></div>
+    <div class="hero__shade"></div>
+    <p class="mono hero__meta"><span class="reveal-line"><span>ACT I — OPENING TITLES</span></span></p>
+    <h1 class="hero__title" aria-label="Light is the only set we build">
+      <span class="line"><span class="line__in">Light is</span></span>
+      <span class="line"><span class="line__in">the <em>only</em></span></span>
+      <span class="line"><span class="line__in">set we build</span></span>
+    </h1>
+    <div class="hero__foot mono">
+      <span>A STUDIO FOR FILM-MINDED INTERFACES</span>
+      <span>SCROLL ↓</span>
+    </div>
+  </section>
+
+  <!-- ACT II -->
+  <section class="gallery" data-chapter="02">
+    <header class="section-head">
+      <p class="mono">02 — LOOKBOOK</p>
+      <h2 class="display">Structures <em>in</em> silence</h2>
+    </header>
+    <div class="gallery__grid">
+      <figure class="g g1" data-speed="0.9" data-cursor="VIEW"><div class="g__mask"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1400&q=80" alt="Glass tower facade"></div><figcaption class="mono">FIG. 01 — FACADE STUDY</figcaption></figure>
+      <figure class="g g2" data-speed="1.5" data-cursor="VIEW"><div class="g__mask"><img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=1000&q=80" alt="Modern building lines"></div><figcaption class="mono">FIG. 02 — GEOMETRY</figcaption></figure>
+      <figure class="g g3" data-speed="0.6" data-cursor="VIEW"><div class="g__mask"><img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=1200&q=80" alt="Brutalist architecture"></div><figcaption class="mono">FIG. 03 — MASS</figcaption></figure>
+      <figure class="g g4" data-speed="1.2" data-cursor="VIEW"><div class="g__mask"><img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80" alt="Architectural interior"></div><figcaption class="mono">FIG. 04 — VOID</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ACT III -->
+  <section class="showcase" data-chapter="03">
+    <div class="showcase__pin">
+      <div class="showcase__head mono"><span>03 — CHAPTERS</span><span class="showcase__count"><b id="panelNow">01</b> / 04</span></div>
+      <div class="showcase__track">
+        <article class="panel" data-cursor="PLAY"><span class="mono panel__no">CH.01 · 00:00:00</span><div class="panel__img"><img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=1600&q=80" alt="Concrete stairs"></div><h3 class="panel__t">Prologue</h3></article>
+        <article class="panel" data-cursor="PLAY"><span class="mono panel__no">CH.02 · 00:04:12</span><div class="panel__img"><img src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=80" alt="Golden hour house"></div><h3 class="panel__t">Golden <em>Hour</em></h3></article>
+        <article class="panel" data-cursor="PLAY"><span class="mono panel__no">CH.03 · 00:09:47</span><div class="panel__img"><img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1600&q=80" alt="Night tower"></div><h3 class="panel__t">Night Shift</h3></article>
+        <article class="panel" data-cursor="PLAY"><span class="mono panel__no">CH.04 · 00:15:30</span><div class="panel__img"><img src="https://images.unsplash.com/photo-1486718448742-163732cd1544?auto=format&fit=crop&w=1600&q=80" alt="Spiral"></div><h3 class="panel__t">Final <em>Cut</em></h3></article>
+      </div>
+      <div class="showcase__bar"><i id="showBar"></i></div>
+    </div>
+  </section>
+
+  <!-- ACT IV -->
+  <section class="index" data-chapter="04">
+    <header class="section-head"><p class="mono">04 — INDEX</p><h2 class="display">Selected <em>reels</em></h2></header>
+    <ul class="index__list">
+      <li class="row" data-cursor="EXPLORE" data-img="https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=800&q=70"><span class="mono">01</span><span class="row__t">Obsidian House</span><span class="mono">2026 / FILM</span></li>
+      <li class="row" data-cursor="EXPLORE" data-img="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=70"><span class="mono">02</span><span class="row__t">Quiet Concrete</span><span class="mono">2025 / WEB</span></li>
+      <li class="row" data-cursor="EXPLORE" data-img="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=70"><span class="mono">03</span><span class="row__t">Vermilion Hours</span><span class="mono">2025 / BRAND</span></li>
+      <li class="row" data-cursor="EXPLORE" data-img="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=800&q=70"><span class="mono">04</span><span class="row__t">Stair Theory</span><span class="mono">2024 / EDITORIAL</span></li>
+      <li class="row" data-cursor="EXPLORE" data-img="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=800&q=70"><span class="mono">05</span><span class="row__t">Last Light</span><span class="mono">2024 / FILM</span></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="footer__in">
+    <p class="mono">END CREDITS — LET’S ROLL</p>
+    <a class="footer__mega" href="mailto:hello@promiq.studio" data-cursor="EXPLORE">Say<br><em>hello</em></a>
+    <div class="footer__bot mono"><span>© 2026 PROMIQ</span><span>JELGAVA · LV</span><span>hello@promiq.studio</span></div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
